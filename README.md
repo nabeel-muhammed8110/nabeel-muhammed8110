@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Nabeel Muhammed 👋
 
-<!--
-**nabeel-muhammed8110/nabeel-muhammed8110** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔐 Cybersecurity Analyst | SOC Enthusiast
 
-Here are some ideas to get you started:
+I am passionate about Cybersecurity, Network Security, Threat Detection, and Incident Response.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Skills
+
+- Network Security
+- Splunk SIEM
+- Wireshark
+- Nmap
+- Kali Linux
+- Cisco Packet Tracer
+- VLAN Configuration
+- Routing & Switching
+- Incident Response
+
+### 🚀 Featured Projects
+
+#### Corporate Network Simulation
+- VLAN Configuration
+- Inter-VLAN Routing
+- ACL Implementation
+- DHCP & DNS Services
+
+#### SOC Brute Force Detection using Splunk
+- Log Collection
+- Attack Detection
+- Alert Creation
+- Incident Investigation
+
+### 📜 Certifications
+- Cisco Networking Academy
+- Cisco Cybersecurity Essentials
+- Google Cybersecurity (if completed)
+
+### 📫 Contact
+
+📧 nabeelmuhammed8110@gmail.com
+
+
+### 🎯 Career Goal
+
+Seeking opportunities as a SOC Analyst, Cybersecurity Analyst, or Network Security Professional.
